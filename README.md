@@ -22,14 +22,23 @@ Gazebo froze on startup with every symptom pointing at the GPU. It was UDP multi
 **[Servo bracket — dual-support mount](https://github.com/huthaifa-foudeh/servo-bracket-dual-support)**
 A printed bracket that adds a second pivot opposite a servo's output shaft, taking the bending moment off the gearbox. Four parts, no fasteners: a slide-in arc retains the shaft and a wedge locks it.
 
+**[Toyota Cressida headlamp bearing](https://github.com/huthaifa-foudeh/toyota-cressida-headlamp-bearing)** — design job
+A replacement for the plastic ball socket of a 1985–88 Cressida's headlamp aiming screw, rebuilt from caliper measurements of a broken original. Parametric OpenSCAD, prints in PETG without supports, standard M6 hardware fitted after printing. Printed and tested.
+
+**[ODROID-M1 NAS case](https://github.com/huthaifa-foudeh/odroid-m1-nas-case)**
+An enclosure for the ODROID-M1 that also holds a 2.5" drive and a 60 mm fan. The board sits on posts under its stock heatsink with no screws through it, and every part prints without supports. Checked in CAD, not printed yet.
+
 **[Cookie vending machine controller](https://github.com/huthaifa-foudeh/digital-logic-cost-optimization)**
 K-map minimisation, then five realisation strategies costed against real IC prices. Three of them need the same package count — only per-family costing finds the cheapest build.
+
+**[attlog-to-excel](https://github.com/huthaifa-foudeh/attlog-to-excel)**
+Turns a fingerprint attendance reader's raw log into one payroll-ready Excel sheet: in, out and hours per day for every employee, with weekly totals. Python, pandas, openpyxl.
 
 ---
 
 ### Tools
 
-`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `PyTorch` · `SolidWorks` · `ESP32` · `Arduino` · `Raspberry Pi` · `Ubuntu` · `Git` · `FDM printing`
+`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `PyTorch` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Ubuntu` · `Git` · `FDM printing`
 
 ### Currently learning
 
@@ -37,4 +46,4 @@ Reinforcement learning for continuous control — PPO, reward shaping, and the g
 
 ---
 
-📍Saudi Arabia · [LinkedIn](https://www.linkedin.com/in/huthaifa-foudeh-1105b5286/)
+📍Saudi Arabia · [Website](https://huthaifa-foudeh.github.io) · [LinkedIn](https://www.linkedin.com/in/huthaifa-foudeh/)
