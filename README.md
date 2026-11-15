@@ -8,6 +8,17 @@ I build hardware and I debug it. Most of what is here is documented from real ma
 
 ---
 
+### Experience
+
+- **Operations developer (contract)**, Madarat United for Logistics Services, Jeddah · May–Jun 2026
+  Order and transport management system in Google Apps Script for daily logistics operations; each run cut from about 7 s to under 0.5 s.
+- **Mechanical project engineer (HVAC)**, Hawakom for HVAC Systems, Amman · Feb–Sep 2025
+  HVAC proposals from client requirements, mechanical layouts in CAD, and on-site installation.
+- **Robotics developer & mechanical designer**, Autonomous Platforms Lab (APL), JUST · Jul 2023–Aug 2024
+  The tracked platform below.
+
+---
+
 ### What I've built
 
 **[Tracked Robotic Platform — 350 kg payload class](https://github.com/huthaifa-foudeh/apl-tracked-platform)**
@@ -23,10 +34,10 @@ Gazebo froze on startup with every symptom pointing at the GPU. It was UDP multi
 A printed bracket that adds a second pivot opposite a servo's output shaft, taking the bending moment off the gearbox. Four parts, no fasteners: a slide-in arc retains the shaft and a wedge locks it.
 
 **[Toyota Cressida headlamp bearing](https://github.com/huthaifa-foudeh/toyota-cressida-headlamp-bearing)** — design job
-A replacement for the plastic ball socket of a 1985–88 Cressida's headlamp aiming screw, rebuilt from caliper measurements of a broken original. Parametric OpenSCAD, prints in PETG without supports, standard M6 hardware fitted after printing. Printed and tested.
+A replacement for the plastic ball socket of a 1985–88 Cressida's headlamp aiming screw, rebuilt from caliper measurements of a broken original. Parametric OpenSCAD, prints in PETG without supports, standard M6 hardware fitted after printing. Printed, tested and delivered. Also on [Printables](https://www.printables.com/model/1912847) and [Thingiverse](https://www.thingiverse.com/thing:7434673).
 
 **[ODROID-M1 NAS case](https://github.com/huthaifa-foudeh/odroid-m1-nas-case)**
-An enclosure for the ODROID-M1 that also holds a 2.5" drive and a 60 mm fan. The board sits on posts under its stock heatsink with no screws through it, and every part prints without supports. Checked in CAD, not printed yet.
+An enclosure for the ODROID-M1 that also holds a 2.5" drive and a 60 mm fan. The board sits on posts under its stock heatsink with no screws through it, and every part prints without supports. Checked in CAD, not printed yet. Also on [Thingiverse](https://www.thingiverse.com/thing:7431704).
 
 **[Cookie vending machine controller](https://github.com/huthaifa-foudeh/digital-logic-cost-optimization)**
 K-map minimisation, then five realisation strategies costed against real IC prices. Three of them need the same package count — only per-family costing finds the cheapest build.
@@ -38,7 +49,7 @@ Turns a fingerprint attendance reader's raw log into one payroll-ready Excel she
 
 ### Tools
 
-`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `PyTorch` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Ubuntu` · `Git` · `FDM printing`
+`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `PyTorch` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Google Apps Script` · `Ubuntu` · `Git` · `FDM printing`
 
 ### Currently learning
 
@@ -46,4 +57,4 @@ Reinforcement learning for continuous control — PPO, reward shaping, and the g
 
 ---
 
-📍Saudi Arabia · [Website](https://huthaifa-foudeh.github.io) · [LinkedIn](https://www.linkedin.com/in/huthaifa-foudeh/)
+📍Jeddah, Saudi Arabia · [Website](https://huthaifa-foudeh.github.io) · [LinkedIn](https://www.linkedin.com/in/huthaifa-foudeh/) · huthaifa.foudeh@gmail.com
