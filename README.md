@@ -33,8 +33,8 @@ Gazebo froze on startup with every symptom pointing at the GPU. It was UDP multi
 **[Servo bracket — dual-support mount](https://github.com/huthaifa-foudeh/servo-bracket-dual-support)**
 A printed bracket that adds a second pivot opposite a servo's output shaft, taking the bending moment off the gearbox. Four parts, no fasteners: a slide-in arc retains the shaft and a wedge locks it.
 
-**[Toyota Cressida headlamp bearing](https://github.com/huthaifa-foudeh/toyota-cressida-headlamp-bearing)** — design job
-A replacement for the plastic ball socket of a 1985–88 Cressida's headlamp aiming screw, rebuilt from caliper measurements of a broken original. Parametric OpenSCAD, prints in PETG without supports, standard M6 hardware fitted after printing. Printed, tested and delivered. Also on [Printables](https://www.printables.com/model/1912847) and [Thingiverse](https://www.thingiverse.com/thing:7434673).
+**[Toyota Cressida parts](https://github.com/huthaifa-foudeh/toyota-cressida-headlamp-bearing)** — design jobs
+Replacement parts for a customer's 1985 Cressida, rebuilt from caliper measurements of broken originals in parametric OpenSCAD. The headlamp adjuster bearing (the ball socket of the aiming screw) prints in PETG without supports, takes standard M6 hardware fitted after printing, and was printed, tested and delivered; it is also on [Printables](https://www.printables.com/model/1912847) and [Thingiverse](https://www.thingiverse.com/thing:7434673). The front seat headrest plate comes as an exact copy, a reinforced version and a fit-check frame; the first fit check confirmed every hole and slot.
 
 **[ODROID-M1 NAS case](https://github.com/huthaifa-foudeh/odroid-m1-nas-case)**
 An enclosure for the ODROID-M1 that also holds a 2.5" drive and a 60 mm fan. The board sits on posts under its stock heatsink with no screws through it, and every part prints without supports. Checked in CAD, not printed yet. Also on [Thingiverse](https://www.thingiverse.com/thing:7431704).
