@@ -1,6 +1,6 @@
 # Huthaifa Foudeh
 
-Final-year Mechanical Engineering student at Jordan University of Science and Technology, working on autonomous mobile robots across the full stack — mechanical design, drivetrain and power electronics, embedded control, and ROS 2.
+Final-year Mechanical Engineering student at Jordan University of Science and Technology, working on autonomous mobile robots across the full stack — mechanical design, drivetrain, power electronics and embedded control.
 
 I build hardware and I debug it. Most of what is here is documented from real machines, not tutorials.
 
@@ -24,9 +24,6 @@ I build hardware and I debug it. Most of what is here is documented from real ma
 **[Tracked Robotic Platform — designed for a 350 kg payload](https://github.com/huthaifa-foudeh/apl-tracked-platform)**
 A four-corner tracked ground platform at the Autonomous Platforms Lab, JUST. I designed the chassis around standard steel tube stock, paired salvaged hoverboard hub motors back-to-back to double drive torque, CNC-machined the sprockets that carry the tracks, built the wiring harness by hand, and validated joystick differential mixing on a low-power LED rig before energising the drivetrain. Halted when funding ended — the built work and the unbuilt plan are documented separately.
 
-**[Autonomous Four-Wheeled Vehicle](https://github.com/huthaifa-foudeh/rover-ws)** — graduation project
-ROS 2 Jazzy and Gazebo Harmonic simulation workspace. Environment bring-up and a YAML-configured `ros_gz_bridge` translating `/cmd_vel` between ROS 2 and Gazebo, verified by teleoperation. Reinforcement learning control in PyTorch is next.
-
 **[Gazebo Harmonic — gz-transport discovery fix](https://github.com/huthaifa-foudeh/gazebo-gz-transport-fix)**
 Gazebo froze on startup with every symptom pointing at the GPU. It was UDP multicast discovery failing on the loopback interface. Root-caused from the transport log, fixed, and automated as a systemd unit. Written up because the problem is common and the documentation is not.
 
@@ -49,12 +46,6 @@ Turns a fingerprint attendance reader's raw log into one payroll-ready Excel she
 
 ### Tools
 
-`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `PyTorch` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Google Apps Script` · `Ubuntu` · `Git` · `FDM printing`
-
-### Currently learning
-
-Reinforcement learning for continuous control — PPO, reward shaping, and the gap between a policy that works in simulation and one that survives contact with hardware.
-
----
+`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Google Apps Script` · `Ubuntu` · `Git` · `FDM printing`
 
 📍Jeddah, Saudi Arabia · [Website](https://huthaifa-foudeh.github.io) · [LinkedIn](https://www.linkedin.com/in/huthaifa-foudeh/) · huthaifa.foudeh@gmail.com
