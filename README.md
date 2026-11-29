@@ -4,6 +4,8 @@ Final-year Mechanical Engineering student at Jordan University of Science and Te
 
 I build hardware and I debug it. Most of what is here is documented from real machines, not tutorials.
 
+AI coding agents are a core part of how I work: I direct agentic tools such as Claude Code to write, debug and document software, then test the result.
+
 **Graduating February 2027.** Looking for hands-on robotics / autonomous systems / R&D work.
 
 ---
@@ -11,7 +13,7 @@ I build hardware and I debug it. Most of what is here is documented from real ma
 ### Experience
 
 - **Operations developer (contract)**, Madarat United for Logistics Services, Jeddah · May–Jun 2026
-  Order and transport management system in Google Apps Script for daily logistics operations; each run cut from about 7 s to under 0.5 s.
+  Order and transport management system in Google Apps Script, built with AI assistance, for daily logistics operations; each run cut from about 7 s to under 0.5 s.
 - **Mechanical project engineer (HVAC)**, Hawakom for HVAC Systems, Amman · Feb–Sep 2025
   HVAC proposals from client requirements, mechanical layouts in CAD, and on-site installation.
 - **Robotics developer & mechanical designer**, Autonomous Platforms Lab (APL), JUST · Jul 2023–Aug 2024
@@ -46,6 +48,6 @@ Turns a fingerprint attendance reader's raw log into one payroll-ready Excel she
 
 ### Tools
 
-`ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Google Apps Script` · `Ubuntu` · `Git` · `FDM printing`
+`Agentic AI (Claude Code)` · `ROS 2 Jazzy` · `Gazebo Harmonic` · `Python` · `C++` · `SolidWorks` · `OpenSCAD` · `ESP32` · `Arduino` · `Raspberry Pi` · `Google Apps Script` · `Ubuntu` · `Git` · `FDM printing`
 
 📍Jeddah, Saudi Arabia · [Website](https://huthaifa-foudeh.github.io) · [LinkedIn](https://www.linkedin.com/in/huthaifa-foudeh/) · huthaifa.foudeh@gmail.com
