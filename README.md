@@ -21,7 +21,7 @@ I build hardware and I debug it. Most of what is here is documented from real ma
 
 ### What I've built
 
-**[Tracked Robotic Platform — 350 kg payload class](https://github.com/huthaifa-foudeh/apl-tracked-platform)**
+**[Tracked Robotic Platform — designed for a 350 kg payload](https://github.com/huthaifa-foudeh/apl-tracked-platform)**
 A four-corner tracked ground platform at the Autonomous Platforms Lab, JUST. I designed the chassis around standard steel tube stock, paired salvaged hoverboard hub motors back-to-back to double drive torque, CNC-machined the sprockets that carry the tracks, built the wiring harness by hand, and validated joystick differential mixing on a low-power LED rig before energising the drivetrain. Halted when funding ended — the built work and the unbuilt plan are documented separately.
 
 **[Autonomous Four-Wheeled Vehicle](https://github.com/huthaifa-foudeh/rover-ws)** — graduation project
